@@ -1,5 +1,7 @@
 # bridza-content-pipeline
 
+> 🌐 **Official Site:** [BRIDZA RF — rf.bridza.com](https://rf.bridza.com) — precision frequency & timing components, engineering calculators and selection resources.
+
 BRIDZA 内容质量管线：用 OpenCode GitHub 集成做自动化 HTML 审查，把 rf 站踩过的围栏坑（裸 JS / 双重 `</script>` / JSON-LD 失配 / hreflang 断链）堵在合并之前。
 
 ## 结构
